@@ -71,9 +71,8 @@ test.describe('Anonimowy formularz', () => {
     await page.getByRole('button', { name: /Nie zapisuj postępu/ }).click()
 
     for (let index = 0; index < 50; index++) {
-      const radio = page.getByRole('radio').first()
-      if (await radio.count()) await radio.check()
-      else await page.getByRole('checkbox').first().check()
+      // Wait for the current question to render; M5Q10 is the only multiselect.
+      await page.locator('main fieldset input').first().check()
 
       await page.getByRole('button', {
         name: index === 49 ? 'Dalej do kontekstu' : 'Dalej →',
