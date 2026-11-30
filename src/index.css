@@ -68,3 +68,127 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@layer components {
+  .landing-shell {
+    background:
+      radial-gradient(ellipse at 50% 0%, rgb(232 228 201 / 42%), transparent 42rem),
+      #f8f8f4;
+  }
+
+  .landing-hero {
+    isolation: isolate;
+    background: linear-gradient(128deg, #f6f0d8 0%, #e9e5c7 100%);
+  }
+
+  .landing-hero-glow {
+    position: absolute;
+    z-index: -1;
+    top: -11rem;
+    right: 25%;
+    width: 28rem;
+    height: 28rem;
+    border-radius: 9999px;
+    background: rgb(255 255 255 / 35%);
+    filter: blur(2px);
+  }
+
+  .landing-brand-card {
+    position: relative;
+    background: #eee6c4;
+  }
+
+  .landing-wordmark {
+    mix-blend-mode: multiply;
+  }
+
+  .landing-orbit {
+    position: absolute;
+    z-index: -1;
+    display: block;
+    border: 1px solid rgb(70 83 58 / 18%);
+    border-radius: 9999px;
+    pointer-events: none;
+    animation: landing-float 7s ease-in-out infinite;
+  }
+
+  .landing-orbit-one {
+    top: -1rem;
+    right: 1rem;
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .landing-orbit-two {
+    bottom: -1.5rem;
+    left: -1rem;
+    width: 6rem;
+    height: 6rem;
+    animation-delay: -2.5s;
+  }
+
+  .landing-eyebrow {
+    color: #59664b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .landing-reveal {
+    animation: landing-enter 650ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .landing-reveal-later {
+    animation-delay: 120ms;
+  }
+
+  .landing-module-detail {
+    animation: landing-enter 280ms ease-out both;
+  }
+
+  .landing-step {
+    animation: landing-enter 550ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .landing-disclosure summary::marker {
+    color: #59664b;
+  }
+
+  @keyframes landing-enter {
+    from {
+      transform: translateY(14px);
+    }
+
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes landing-float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-reveal,
+  .landing-module-detail,
+  .landing-step,
+  .landing-orbit {
+    animation: none !important;
+  }
+
+  .landing-module-option,
+  .landing-primary-cta,
+  .landing-privacy-mark {
+    transition: none !important;
+  }
+}

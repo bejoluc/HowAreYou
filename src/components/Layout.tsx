@@ -13,13 +13,19 @@ export function Layout() {
 
       {/* Nagłówek */}
       <header className="border-b border-gray-200 bg-white no-print" role="banner">
-        <div className="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
           <Link
             to="/"
-            className="text-teal-700 font-semibold text-lg hover:text-teal-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700"
+            className="group flex items-center gap-3 rounded-lg font-semibold text-[#35452f] hover:text-[#263121] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#263121]"
             aria-label="Mapa trudności — strona główna"
           >
-            Mapa trudności
+            <img
+              src="/hay-mark.jpeg"
+              alt=""
+              aria-hidden="true"
+              className="h-10 w-10 rounded-xl object-cover ring-1 ring-[#59664b]/20 transition-transform duration-200 group-hover:scale-105"
+            />
+            <span className="text-base sm:text-lg">Mapa trudności</span>
           </Link>
 
           <nav aria-label="Nawigacja pomocnicza" className="flex items-center gap-4 text-sm">
