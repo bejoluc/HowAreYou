@@ -180,7 +180,6 @@ export function QuestionnairePage() {
           currentResponse={currentResponse}
           onAnswer={handleAnswer}
           questionNumber={idx + 1}
-          totalQuestions={ALL_QUESTIONS.length}
         />
       </div>
 

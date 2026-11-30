@@ -5,10 +5,9 @@ interface QuestionCardProps {
   currentResponse: QuestionResponse | undefined
   onAnswer: (questionId: string, value: ResponseValue) => void
   questionNumber: number
-  totalQuestions: number
 }
 
-export function QuestionCard({ question, currentResponse, onAnswer }: QuestionCardProps) {
+export function QuestionCard({ question, currentResponse, onAnswer, questionNumber }: QuestionCardProps) {
   const currentValue = currentResponse?.value
 
   const isMultiselect = question.kind === 'multiselect'
@@ -43,6 +42,7 @@ export function QuestionCard({ question, currentResponse, onAnswer }: QuestionCa
       {/* Treść pytania */}
       <fieldset>
         <legend className="text-base sm:text-lg font-medium text-gray-900 leading-snug mb-1">
+          <span className="mr-2 font-semibold text-teal-700">{questionNumber}.</span>
           {question.text}
         </legend>
 
