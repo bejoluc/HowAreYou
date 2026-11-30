@@ -5,6 +5,8 @@ import { resolve } from 'path'
 // https://vite.dev/guide/
 export default defineConfig({
   plugins: [react()],
+  // Relative URLs work both on the project Pages URL and on howareyou.pl.
+  base: './',
   resolve: {
     alias: {
       '@': resolve(__dirname, 'src'),
