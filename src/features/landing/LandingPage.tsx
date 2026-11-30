@@ -181,8 +181,8 @@ export function LandingPage() {
             </p>
           </div>
           <ol className="mt-8 grid gap-4 md:grid-cols-3">
-            {STEPS.map((step, index) => (
-              <li key={step.number} className="landing-step rounded-2xl border border-[#e5e5d9] bg-[#faf9f2] p-5" style={{ animationDelay: `${index * 100}ms` }}>
+            {STEPS.map((step) => (
+              <li key={step.number} className="landing-step rounded-2xl border border-[#e5e5d9] bg-[#faf9f2] p-5">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#e7e5cd] text-xs font-bold tracking-wide text-[#35452f]">{step.number}</span>
                 <h3 className="mt-4 text-base font-semibold text-[#30372a]">{step.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">{step.desc}</p>

@@ -13,19 +13,12 @@ export function ProgressBar({ label, value, max }: ProgressBarProps) {
         <span className="text-sm text-gray-700">{label}</span>
         <span className="text-sm text-gray-500">{percent}%</span>
       </div>
-      <div
-        className="h-2 bg-gray-200 rounded-full overflow-hidden"
-        role="progressbar"
-        aria-valuenow={value}
-        aria-valuemin={0}
-        aria-valuemax={max}
+      <progress
+        className="progress-track"
+        value={max > 0 ? Math.min(Math.max(value, 0), max) : 0}
+        max={max > 0 ? max : 1}
         aria-label={label}
-      >
-        <div
-          className="h-full bg-teal-500 rounded-full transition-all duration-300"
-          style={{ width: `${percent}%` }}
-        />
-      </div>
+      />
     </div>
   )
 }
