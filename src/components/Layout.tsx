@@ -20,7 +20,7 @@ export function Layout() {
             aria-label="Mapa trudności — strona główna"
           >
             <img
-              src="/hay-mark.jpeg"
+              src="./hay-mark.jpeg"
               alt=""
               aria-hidden="true"
               className="h-10 w-10 rounded-xl object-cover ring-1 ring-[#59664b]/20 transition-transform duration-200 group-hover:scale-105"

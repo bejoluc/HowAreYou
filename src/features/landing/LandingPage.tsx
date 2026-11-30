@@ -97,7 +97,7 @@ export function LandingPage() {
           <div className="landing-reveal landing-reveal-later relative z-10 mx-auto w-full max-w-xl lg:max-w-none">
             <div className="landing-brand-card overflow-hidden rounded-[1.6rem] border border-white/70 p-3 shadow-2xl shadow-[#3d4630]/15 sm:p-4">
               <img
-                src="/hay-logo.jpeg"
+                src="./hay-logo.jpeg"
                 alt="HAY — How Are You, miejsce edukacji i wspierania diagnozy"
                 className="landing-wordmark block w-full rounded-[1.2rem]"
                 fetchPriority="high"
